@@ -5,7 +5,7 @@
   "source": "github-graphql",
   "sourceNote": "yoshi389111/github-profile-3d-contrib fetchData(year) + aggregateUserInfo (unmodified).",
   "username": "Vinh5905",
-  "fetchedAt": "2026-12-01T09:26:28.021Z",
+  "fetchedAt": "2026-12-02T16:15:18.308Z",
   "calendar": [
     {
       "date": "2026-01-01",
@@ -1674,7 +1674,7 @@
     },
     {
       "date": "2026-11-30",
-      "count": 18,
+      "count": 16,
       "level": 2
     },
     {
@@ -1684,8 +1684,8 @@
     },
     {
       "date": "2026-12-02",
-      "count": 0,
-      "level": 0
+      "count": 2,
+      "level": 1
     },
     {
       "date": "2026-12-03",
