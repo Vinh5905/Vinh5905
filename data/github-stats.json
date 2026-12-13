@@ -3,43 +3,8 @@
   "source": "github-graphql",
   "sourceNote": "yoshi389111/github-profile-3d-contrib fetchData + aggregateUserInfo (unmodified).",
   "username": "Vinh5905",
-  "fetchedAt": "2026-12-12T10:35:51.910Z",
+  "fetchedAt": "2026-12-13T08:43:00.177Z",
   "calendar": [
-    {
-      "date": "2025-12-07",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-08",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-09",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-10",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-11",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-12",
-      "count": 0,
-      "level": 0
-    },
-    {
-      "date": "2025-12-13",
-      "count": 0,
-      "level": 0
-    },
     {
       "date": "2025-12-14",
       "count": 0,
@@ -1857,8 +1822,13 @@
     },
     {
       "date": "2026-12-12",
-      "count": 0,
-      "level": 0
+      "count": 6,
+      "level": 1
+    },
+    {
+      "date": "2026-12-13",
+      "count": 12,
+      "level": 1
     }
   ],
   "languages": [
@@ -1870,12 +1840,12 @@
     {
       "language": "Python",
       "color": "#3572A5",
-      "contributions": 262
+      "contributions": 267
     },
     {
       "language": "HCL",
       "color": "#844FBA",
-      "contributions": 54
+      "contributions": 55
     },
     {
       "language": "TypeScript",
@@ -1885,7 +1855,7 @@
     {
       "language": "JavaScript",
       "color": "#f1e05a",
-      "contributions": 44
+      "contributions": 46
     },
     {
       "language": "Jupyter Notebook",
@@ -1899,11 +1869,11 @@
     }
   ],
   "totals": {
-    "contributions": 1301,
-    "commits": 818,
+    "contributions": 1319,
+    "commits": 826,
     "issues": 251,
-    "pullRequests": 187,
-    "reviews": 20,
+    "pullRequests": 193,
+    "reviews": 24,
     "repositories": 25,
     "stars": 7,
     "forks": 6
